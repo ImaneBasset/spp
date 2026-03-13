@@ -1,0 +1,25 @@
+flowchart TD
+    A([Start]) --> B["Initialise solution\nand parameters"]
+    B --> C{"More iterations?"}
+    C -- No --> D(["Return best solution"])
+    C -- Yes --> E["Check coverage\n(uncovered / over-covered\nflights)"]
+    E --> F["Generate neighbour\n(add / remove / flip\nschedule)"]
+    F --> G["Evaluate neighbour\nΔ fitness"]
+    G --> H{"Accept move?\nMetropolis\nacceptance"}
+    H -- Yes --> I["Update solution\n(update best if improved)"]
+    H -- No --> J["Keep current solution"]
+    I --> K["Cool temperature"]
+    J --> K
+    K --> C
+
+    style A fill:#4a90d9,stroke:#2a5f8f,color:#fff
+    style D fill:#2a5f8f,stroke:#1a3f5f,color:#fff
+    style C fill:#f5a623,stroke:#c7841a,color:#fff
+    style H fill:#f5a623,stroke:#c7841a,color:#fff
+    style B fill:#fff,stroke:#333,color:#333
+    style E fill:#fff,stroke:#333,color:#333
+    style F fill:#fff,stroke:#333,color:#333
+    style G fill:#fff,stroke:#333,color:#333
+    style I fill:#fff,stroke:#333,color:#333
+    style J fill:#fff,stroke:#333,color:#333
+    style K fill:#fff,stroke:#333,color:#333

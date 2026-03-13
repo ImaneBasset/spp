@@ -1,0 +1,106 @@
+Improved BGA Results – 30 runs
+Parameters: POP_SIZE=100  N_GEN=500  PC=0.8  PM=None  PF=0.45
+=================================================================
+
+Problem: sppnw41
+  mean=11328.40  std=48.05  best=11307  worst=11457  feasible=30/30
+  all costs: [11307, 11307, 11307, 11307, 11307, 11307, 11307, 11307, 11307, 11307, 11307, 11307, 11307, 11430, 11457, 11307, 11430, 11307, 11307, 11307, 11307, 11430, 11307, 11307, 11430, 11307, 11307, 11307, 11307, 11307]
+  run  1: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run  2: schedules=[np.int64(0), np.int64(10), np.int64(61), np.int64(76), np.int64(139)]  feasible=YES
+  run  3: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(139)]  feasible=YES
+  run  4: schedules=[np.int64(0), np.int64(10), np.int64(61), np.int64(76), np.int64(140)]  feasible=YES
+  run  5: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(139)]  feasible=YES
+  run  6: schedules=[np.int64(0), np.int64(10), np.int64(61), np.int64(76), np.int64(139)]  feasible=YES
+  run  7: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run  8: schedules=[np.int64(0), np.int64(10), np.int64(61), np.int64(76), np.int64(139)]  feasible=YES
+  run  9: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run 10: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run 11: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run 12: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(139)]  feasible=YES
+  run 13: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(139)]  feasible=YES
+  run 14: schedules=[np.int64(0), np.int64(10), np.int64(58), np.int64(79), np.int64(141)]  feasible=YES
+  run 15: schedules=[np.int64(0), np.int64(10), np.int64(58), np.int64(70), np.int64(187)]  feasible=YES
+  run 16: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run 17: schedules=[np.int64(0), np.int64(10), np.int64(58), np.int64(79), np.int64(141)]  feasible=YES
+  run 18: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run 19: schedules=[np.int64(0), np.int64(10), np.int64(61), np.int64(76), np.int64(139)]  feasible=YES
+  run 20: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run 21: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run 22: schedules=[np.int64(0), np.int64(10), np.int64(58), np.int64(79), np.int64(141)]  feasible=YES
+  run 23: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run 24: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(139)]  feasible=YES
+  run 25: schedules=[np.int64(0), np.int64(10), np.int64(58), np.int64(79), np.int64(141)]  feasible=YES
+  run 26: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(140)]  feasible=YES
+  run 27: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(139)]  feasible=YES
+  run 28: schedules=[np.int64(0), np.int64(10), np.int64(61), np.int64(76), np.int64(139)]  feasible=YES
+  run 29: schedules=[np.int64(0), np.int64(10), np.int64(61), np.int64(76), np.int64(139)]  feasible=YES
+  run 30: schedules=[np.int64(0), np.int64(10), np.int64(60), np.int64(76), np.int64(139)]  feasible=YES
+
+Problem: sppnw42
+  mean=9035.53  std=964.43  best=7666  worst=10542  feasible=30/30
+  all costs: [7806, 7946, 8274, 10530, 10006, 7666, 8766, 10190, 8802, 10126, 7946, 7938, 10042, 7666, 10542, 8766, 7674, 7674, 9190, 8966, 9970, 10248, 8968, 10088, 9260, 9684, 9234, 8276, 8802, 10020]
+  run  1: schedules=[np.int64(1), np.int64(4), np.int64(132), np.int64(561), np.int64(953)]  feasible=YES
+  run  2: schedules=[np.int64(1), np.int64(4), np.int64(118), np.int64(659), np.int64(1044)]  feasible=YES
+  run  3: schedules=[np.int64(0), np.int64(55), np.int64(118), np.int64(714), np.int64(946)]  feasible=YES
+  run  4: schedules=[np.int64(0), np.int64(29), np.int64(149), np.int64(459)]  feasible=YES
+  run  5: schedules=[np.int64(0), np.int64(32), np.int64(170), np.int64(557), np.int64(649)]  feasible=YES
+  run  6: schedules=[np.int64(0), np.int64(55), np.int64(132), np.int64(529), np.int64(1057)]  feasible=YES
+  run  7: schedules=[np.int64(0), np.int64(30), np.int64(132), np.int64(565), np.int64(1057)]  feasible=YES
+  run  8: schedules=[np.int64(0), np.int64(11), np.int64(320), np.int64(667), np.int64(882)]  feasible=YES
+  run  9: schedules=[np.int64(0), np.int64(16), np.int64(196), np.int64(565), np.int64(1057)]  feasible=YES
+  run 10: schedules=[np.int64(0), np.int64(32), np.int64(128), np.int64(620)]  feasible=YES
+  run 11: schedules=[np.int64(1), np.int64(4), np.int64(118), np.int64(659), np.int64(1045)]  feasible=YES
+  run 12: schedules=[np.int64(1), np.int64(4), np.int64(195), np.int64(375), np.int64(557)]  feasible=YES
+  run 13: schedules=[np.int64(0), np.int64(43), np.int64(144), np.int64(460)]  feasible=YES
+  run 14: schedules=[np.int64(0), np.int64(55), np.int64(132), np.int64(529), np.int64(1057)]  feasible=YES
+  run 15: schedules=[np.int64(0), np.int64(41), np.int64(163), np.int64(561), np.int64(612)]  feasible=YES
+  run 16: schedules=[np.int64(0), np.int64(30), np.int64(132), np.int64(565), np.int64(1057)]  feasible=YES
+  run 17: schedules=[np.int64(1), np.int64(4), np.int64(132), np.int64(529), np.int64(1057)]  feasible=YES
+  run 18: schedules=[np.int64(1), np.int64(4), np.int64(132), np.int64(529), np.int64(1057)]  feasible=YES
+  run 19: schedules=[np.int64(0), np.int64(41), np.int64(132), np.int64(537), np.int64(1024)]  feasible=YES
+  run 20: schedules=[np.int64(1), np.int64(3), np.int64(118), np.int64(690), np.int64(963)]  feasible=YES
+  run 21: schedules=[np.int64(0), np.int64(33), np.int64(145), np.int64(459)]  feasible=YES
+  run 22: schedules=[np.int64(0), np.int64(11), np.int64(375), np.int64(536), np.int64(649)]  feasible=YES
+  run 23: schedules=[np.int64(0), np.int64(30), np.int64(118), np.int64(716), np.int64(1044)]  feasible=YES
+  run 24: schedules=[np.int64(0), np.int64(41), np.int64(131), np.int64(666), np.int64(882)]  feasible=YES
+  run 25: schedules=[np.int64(0), np.int64(16), np.int64(214), np.int64(561), np.int64(714)]  feasible=YES
+  run 26: schedules=[np.int64(0), np.int64(25), np.int64(147), np.int64(690), np.int64(964)]  feasible=YES
+  run 27: schedules=[np.int64(0), np.int64(16), np.int64(195), np.int64(565), np.int64(1059)]  feasible=YES
+  run 28: schedules=[np.int64(0), np.int64(55), np.int64(146), np.int64(525), np.int64(714)]  feasible=YES
+  run 29: schedules=[np.int64(0), np.int64(16), np.int64(196), np.int64(565), np.int64(1057)]  feasible=YES
+  run 30: schedules=[np.int64(0), np.int64(41), np.int64(131), np.int64(649), np.int64(975)]  feasible=YES
+
+Problem: sppnw43
+  mean=9361.13  std=397.51  best=9012  worst=10274  feasible=30/30
+  all costs: [9012, 9652, 9462, 9138, 9742, 9984, 9138, 10056, 10274, 9012, 10274, 9570, 9012, 9554, 9138, 9012, 9138, 9586, 9012, 9808, 9138, 9570, 9012, 9138, 9012, 9012, 9012, 9216, 9138, 9012]
+  run  1: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+  run  2: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(263), np.int64(296), np.int64(799), np.int64(919)]  feasible=YES
+  run  3: schedules=[np.int64(0), np.int64(30), np.int64(98), np.int64(174), np.int64(796), np.int64(819)]  feasible=YES
+  run  4: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(212), np.int64(296), np.int64(796)]  feasible=YES
+  run  5: schedules=[np.int64(0), np.int64(5), np.int64(155), np.int64(296), np.int64(621), np.int64(796)]  feasible=YES
+  run  6: schedules=[np.int64(0), np.int64(79), np.int64(155), np.int64(244), np.int64(296), np.int64(605), np.int64(799)]  feasible=YES
+  run  7: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(212), np.int64(296), np.int64(796)]  feasible=YES
+  run  8: schedules=[np.int64(0), np.int64(66), np.int64(111), np.int64(216), np.int64(296), np.int64(796)]  feasible=YES
+  run  9: schedules=[np.int64(0), np.int64(7), np.int64(148), np.int64(296), np.int64(621), np.int64(796)]  feasible=YES
+  run 10: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+  run 11: schedules=[np.int64(0), np.int64(7), np.int64(148), np.int64(296), np.int64(621), np.int64(796)]  feasible=YES
+  run 12: schedules=[np.int64(0), np.int64(30), np.int64(98), np.int64(174), np.int64(803), np.int64(813)]  feasible=YES
+  run 13: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+  run 14: schedules=[np.int64(0), np.int64(30), np.int64(98), np.int64(171), np.int64(796), np.int64(919)]  feasible=YES
+  run 15: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(212), np.int64(296), np.int64(796)]  feasible=YES
+  run 16: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+  run 17: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(212), np.int64(296), np.int64(796)]  feasible=YES
+  run 18: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(192), np.int64(324), np.int64(813)]  feasible=YES
+  run 19: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+  run 20: schedules=[np.int64(0), np.int64(79), np.int64(98), np.int64(170), np.int64(600), np.int64(803)]  feasible=YES
+  run 21: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(212), np.int64(296), np.int64(796)]  feasible=YES
+  run 22: schedules=[np.int64(0), np.int64(30), np.int64(98), np.int64(174), np.int64(803), np.int64(813)]  feasible=YES
+  run 23: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+  run 24: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(212), np.int64(296), np.int64(796)]  feasible=YES
+  run 25: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+  run 26: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+  run 27: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+  run 28: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(244), np.int64(296), np.int64(731)]  feasible=YES
+  run 29: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(212), np.int64(296), np.int64(796)]  feasible=YES
+  run 30: schedules=[np.int64(0), np.int64(30), np.int64(155), np.int64(157), np.int64(803), np.int64(813)]  feasible=YES
+
